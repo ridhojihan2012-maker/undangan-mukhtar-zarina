@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ngunduh Mantu Mukhtar & Zarina</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Georgia,serif;
+ background:#4b0b1b;color:#f8e7ca;
+ text-align:center;overflow-x:hidden;
+}
+.cover{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;padding:30px;
+ background:radial-gradient(circle,#842b43,#4b0b1b 65%,#26040d);
+}
+.frame{
+ width:100%;max-width:520px;padding:40px 20px;
+ border:2px solid #e5c17e;
+ outline:1px solid #e5c17e;outline-offset:7px;
+ position:relative;
+}
+.cover h1{font-size:34px;line-height:1.5;color:#f6d99c}
+.cover h3{letter-spacing:4px;color:#f6d99c}
+button,.map{
+ display:inline-block;border:1px solid #ffe2a8;
+ background:linear-gradient(135deg,#f5d99b,#bd914b);
+ color:#4b0b1b;padding:13px 26px;
+ border-radius:30px;text-decoration:none;
+ font-weight:bold;cursor:pointer;margin-top:20px;
+}
+section{
+ padding:65px 20px;
+ background:linear-gradient(145deg,#4b0b1b,#711a31,#4b0b1b);
+ position:relative;
+}
+h2{color:#f3d18e;font-size:27px;margin-bottom:22px}
+h3{color:#f3d18e}
+.gold{color:#e7bd75}
+.divider{font-size:32px;color:#e7bd75;margin:25px}
+.desc{
+ max-width:650px;margin:auto;line-height:2;
+ color:#fff0df;
+}
+.names{font-size:29px;color:#f6d99c;margin:22px 0}
+.flower{
+ font-size:26px;color:#e9bd78;margin:15px;
+}
+.flower::after{content:" 🌹 ✿ 🌸 ❀ 🌹"}
+.photo-container{
+ display:flex;flex-wrap:wrap;justify-content:center;
+ gap:22px;margin:30px auto;
+}
+.photo-box{
+ width:100%;max-width:270px;
+ padding:10px;background:#601426;
+ border:2px solid #d9b16b;border-radius:15px;
+ box-shadow:0 5px 20px #21030b;
+}
+.photo-box img{
+ width:100%;height:280px;object-fit:cover;
+ border-radius:9px;
+}
+.photo-box p{padding:12px;color:#f5d99b}
+.event{background:#390815}
+.eventbox{
+ max-width:520px;margin:25px auto;
+ padding:25px;line-height:2.1;
+ border:1px solid #d6ad65;border-radius:15px;
+ background:#571225;
+}
+.countdown{
+ display:flex;justify-content:center;flex-wrap:wrap;
+ gap:12px;margin:30px auto;
+}
+.time{
+ background:#7c233b;border:1px solid #e4c17d;
+ border-radius:12px;padding:15px;min-width:75px;
+}
+.time strong{display:block;font-size:25px;color:#ffe1a1}
+.family{
+ max-width:650px;margin:20px auto;
+ background:#601426;border:1px solid #d6ad65;
+ border-radius:15px;padding:25px;line-height:2;
+}
+.family-list{
+ max-width:600px;margin:20px auto;
+ text-align:left;line-height:2.2;
+ background:#601426;border:1px solid #d6ad65;
+ padding:25px 35px;border-radius:15px;
+}
+.family-list li{padding:5px}
+footer{
+ background:#29040d;padding:45px 20px;
+ border-top:2px solid #d6ad65;line-height:2;
+}
+@media(max-width:480px){
+ .cover h1{font-size:27px}
+ .names{font-size:25px}
+ section{padding:50px 18px}
+}
+/* Hiasan bunga di sudut */
+.decor{
+ position:absolute;top:10px;left:8px;
+ font-size:26px;color:#e9bd78;opacity:.8;
+}
+.decor.right{left:auto;right:8px}
+</style>
+</head>
+
+<body>
+
+<div class="cover" id="cover">
+ <div class="frame">
+  <div class="flower">🌹 ❀ 🌸</div>
+  <h3>UNDANGAN</h3>
+  <p style="margin:20px">NGUNDUH MANTU & AKIKAH</p>
+  <h1>Mukhtar Sigit Baizury<br>
+  <span class="gold">&</span><br>Zarina</h1>
+  <div class="divider">❀ ❦ ❀</div>
+  <p>Beserta Akikah Putri Tercinta</p>
+  <h2 style="margin:15px">Jihan Utami Baizura</h2>
+  <p>Minggu, 06 Desember 2026</p>
+  <p style="margin-top:25px">Kepada Yth.</p>
+  <p>Bapak/Ibu/Saudara/i</p>
+  <button onclick="buka()">BUKA UNDANGAN</button>
+  <div class="flower">🌸 ❀ 🌹</div>
+ </div>
+</div>
+
+<div id="isi" style="display:none">
+
+<section>
+ <div class="decor">🌹</div>
+ <div class="decor right">🌸</div>
+ <p class="gold">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+ <div class="divider">❀ ❦ ❀</div>
+ <h2>Assalamu'alaikum Wr. Wb.</h2>
+ <p class="desc">
+ Dengan memohon rahmat dan ridho Allah SWT,
+ kami bermaksud mengundang Bapak/Ibu/Saudara/i
+ untuk menghadiri acara Ngunduh Mantu sekaligus
+ Akikah putri tercinta kami.
+ <br><br>
+ Merupakan suatu kehormatan dan kebahagiaan
+ bagi kami apabila berkenan hadir memberikan doa restu.
+ </p>
+ <div class="divider">🌹 ❀ 🌹</div>
+ <p class="gold">Kedua Mempelai</p>
+ <div class="names">
+ Mukhtar Sigit Baizury<br>
+ <span class="gold">&</span><br>
+ Zarina
+ </div>
+ <div class="divider">❀ ❦ ❀</div>
+ <p class="gold">Putri yang Diakikahkan</p>
+ <div class="names">Jihan Utami Baizura</div>
+ <div class="flower">🌸 🌹 ❀</div>
+</section>
+
+<section>
+ <h2>Galeri Keluarga</h2>
+ <p class="desc">Momen bahagia bersama keluarga tercinta.</p>
+ <div class="photo-container">
+  <div class="photo-box">
+   <img src="foto-pengantin.jpg" alt="Foto pengantin">
+   <p>Kedua Mempelai</p>
+  </div>
+  <div class="photo-box">
+   <img src="foto-orang-tua.jpg" alt="Foto orang tua">
+   <p>Bapak Eko Sahputra & Ibu Nila Sriwaty</p>
+  </div>
+ </div>
+ <p class="gold">🌹 ❀ 🌹</p>
+</section>
+
+<section>
+ <h2>Menuju Hari Bahagia</h2>
+ <p>Minggu, 06 Desember 2026</p>
+ <div class="countdown">
+  <div class="time"><strong id="d">00</strong>Hari</div>
+  <div class="time"><strong id="h">00</strong>Jam</div>
+  <div class="time"><strong id="m">00</strong>Menit</div>
+  <div class="time"><strong id="s">00</strong>Detik</div>
+ </div>
+</section>
+
+<section class="event">
+ <h2>Detail Acara</h2>
+ <div class="divider">❀ ❦ ❀</div>
+ <div class="eventbox">
+  <h3>NGUNDUH MANTU & AKIKAH</h3>
+  <p><b>Hari</b><br>Minggu</p>
+  <p><b>Tanggal</b><br>06 Desember 2026</p>
+  <p><b>Waktu</b><br>10.00 WIB s.d. Selesai</p>
+  <p><b>Tempat</b><br>
+  Jl. Sejahtera, Dusun IV,<br>
+  Desa Tanjung Alam</p>
+ </div>
+ <a class="map"
+ href="https://www.google.com/maps/search/?api=1&query=Jl.+Sejahtera+Dusun+IV+Desa+Tanjung+Alam"
+ target="_blank">LIHAT LOKASI</a>
+</section>
+
+<section>
+ <h2>Hormat Kami</h2>
+ <div class="divider">🌹 ❀ 🌹</div>
+ <div class="family">
+  <h3>Keluarga Mempelai</h3>
+  <p style="margin-top:15px">
+  Bapak EKO SAHPUTRA<br>
+  <b>(Eko Makmur)</b>
+  </p>
+  <p>&</p>
+  <p>Ibu Nila Sriwaty</p>
+ </div>
+</section>
+
+<section>
+ <h2>Turut Mengundang</h2>
+ <div class="divider">❀ ❦ ❀</div>
+ <div class="family-list">
+  <ol>
+   <li>Ir. Sahrum / Istri (Uwak)</li>
+   <li>Ir. Faridah Hanum / Suami (Uwak)</li>
+   <li>Maharani / Suami (Ibuk)</li>
+   <li>Waldi Salman / Istri (Uwak)</li>
+   <li>Pario / Istri (Kadus IV)</li>
+   <li>Dan seluruh keluarga besar</li>
+  </ol>
+ </div>
+</section>
+
+<section>
+ <h2>Doa dan Restu</h2>
+ <div class="desc">
+ Semoga kedua mempelai menjadi keluarga
+ yang sakinah, mawaddah, warahmah.
+ <br><br>
+ Semoga Jihan Utami Baizura tumbuh menjadi
+ anak yang salehah, sehat, berbakti kepada
+ kedua orang tua, dan selalu dalam lindungan Allah SWT.
+ <br><br>
+ Atas kehadiran serta doa restunya,
+ kami mengucapkan terima kasih.
+ </div>
+ <div class="divider">🌹 ❀ 🌹</div>
+ <h2>Wassalamu'alaikum Wr. Wb.</h2>
+ <div class="names">Mukhtar & Zarina</div>
+ <p class="gold">Beserta keluarga besar</p>
+</section>
+
+<footer>
+ <div class="flower">🌹 ❀ 🌸</div>
+ <p>Dengan penuh cinta dan kebahagiaan</p>
+ <h2>Mukhtar & Zarina</h2>
+ <p>Ngunduh Mantu & Akikah</p>
+ <p>06 Desember 2026</p>
+ <div class="flower">🌸 ❀ 🌹</div>
+ <small>© Undangan Keluarga</small>
+</footer>
+
+</div>
+
+<script>
+function buka(){
+ document.getElementById("cover").style.display="none";
+ document.getElementById("isi").style.display="block";
+ window.scrollTo(0,0);
+}
+
+function countdown(){
+ const target=new Date("2026-12-06T10:00:00+07:00").getTime();
+ const sisa=target-Date.now();
+
+ if(sisa<=0){
+  ["d","h","m","s"].forEach(x=>
+   document.getElementById(x).innerText="00");
+  return;
+ }
+
+ document.getElementById("d").innerText=Math.floor(sisa/86400000);
+ document.getElementById("h").innerText=Math.floor(sisa%86400000/3600000);
+ document.getElementById("m").innerText=Math.floor(sisa%3600000/60000);
+ document.getElementById("s").innerText=Math.floor(sisa%60000/1000);
+}
+countdown();
+setInterval(countdown,1000);
+</script>
+
+</body>
+</html>
